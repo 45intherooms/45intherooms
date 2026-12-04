@@ -37,7 +37,10 @@ i also like waapp, fnaf, and adventure time/fionna and cake.. i may know more
  uhh strawpage is down for a while
  <br> https://45intherooms.atabook.org/<br>
  <p align="center">
- come chat + i sign back always !!
+ come chat + i sign back always !!<br><br>
+ my roblox profile, friend me freely !! (17-18+ age range, I DONT HAVE CHAT !!! )
+ https://www.roblox.com/users/12095698468/profile
+ </p>
 
 <br><br>
 <p align="center">PT/OTHER INFO !!!
