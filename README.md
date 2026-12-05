@@ -12,18 +12,17 @@
 <br><img src="https://poempuppy.neocities.org/resources/buttons/IMG_8431.GIF"> <img src="https://poempuppy.neocities.org/resources/buttons/tumblr_5170ee806fccf452f22e93f4d242eceb_c64d1c53_75.webp">
 
 <p align="center">
-<img src="https://i.postimg.cc/3JBB9t4H/black.gif"/> $`{\color{#f5bfeb}\text{im 45 (as in name), angel or etc '}}`$ <img src="https://i.postimg.cc/3JBB9t4H/black.gif"/>
+<img src="https://i.postimg.cc/3JBB9t4H/black.gif"/> $`{\color{#f5bfeb}\text{Angel | Moe '}}`$ <img src="https://i.postimg.cc/3JBB9t4H/black.gif"/>
 </center>
 <p align="center">
-<img src="https://poempuppy.neocities.org/resources/pixels/2yvms8.gif"/> $`{\color{#a17599}\text{feel free to c+h/hang around  '}}`$ <img src="https://poempuppy.neocities.org/resources/pixels/2yvms8.gif"/>
+<img src="https://poempuppy.neocities.org/resources/pixels/2yvms8.gif"/> $`{\color{#a17599}\text{ADULT USER  '}}`$ <img src="https://poempuppy.neocities.org/resources/pixels/2yvms8.gif"/>
 </center>
  <p align="center">
-$`{\color{#ff00d4}\text{I'm an ADULT !!!'}}`$<br><br>
-  friending/mooting/socials= 17 - 18+ age range<br> 
- $`{\color{#f5bfeb}\text{you can anytime friend me if we met, ! but otherwise i really like to make friends, and i love talking about my interests and other stuff.'}}`$   <br>
+$`{\color{#ff00d4}\text{Friending/Mooting = 17-18+ age range'}}`$<br><br>
+ $`{\color{#f5bfeb}\text{'}}`$   <br>
  </p>
 <p align="center">
-$`{\color{#f5bfeb}\text{i also do art trades, please ask me anytime'}}`$
+$`{\color{#f5bfeb}\text{About me!'}}`$
 </p>
 <details>
 <summary align="center">my interests</summary>
