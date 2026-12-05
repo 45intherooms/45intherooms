@@ -34,3 +34,6 @@ https://colormytree.me/2026/01M93K1V5PBYWRB2DPGCWS106Z
  $`{\color{#f5bfeb}\text{My Roblox Profile ( Friend me freely. I don't have chat! )}}`$<br>
  https://www.roblox.com/users/12095698468/profile
  </p>
+
+ <p align="center">
+ <img src="https://pixelsafari.neocities.org/stamps/cute/iheartpinkandblack.png" width="97" height="54"><br>
