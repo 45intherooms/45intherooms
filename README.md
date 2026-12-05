@@ -36,5 +36,5 @@ https://colormytree.me/2026/01M93K1V5PBYWRB2DPGCWS106Z
  </p>
 
  <p align="center">
- <img src="https://pixelsafari.neocities.org/stamps/cute/iheartpinkandblack.png" width="97" height="54"> <img src="https://pixelsafari.neocities.org/stamps/food/strawberries1.gif" width="97" height="54"> 
+ <img src="https://pixelsafari.neocities.org/stamps/cute/iheartpinkandblack.png" width="97" height="54"> <img src="https://pixelsafari.neocities.org/stamps/food/strawberries1.gif" width="97" height="54"> <img src="https://y2k.neocities.org/stamps2/d66f06465e712ce90665134a843e51b1-da12l3a.png" width="97" height="54">
  </p>
