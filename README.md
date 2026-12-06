@@ -21,6 +21,18 @@ $`{\color{#ff00d4}\text{Friending/Mooting = 17-18+ age range'}}`$<br><br>
  <p align="center">
   I usually animate and hope to create a neocities, but coding is so hard :'). I also go around signing Atabooks and trees!
  </p><br><br>
+
+<p align="center">
+<img src="https://wowzow.neocities.org/div/div12.png"/> 
+</p>
+<p align="center">
+ <img src="https://styrofoampuppy.neocities.org/images/stamps/f1help.png"/> <img src="https://oddityz.neocities.org/stamps/pink/keyboard.gif"/> <img src="https://styrofoampuppy.neocities.org/images/stamps/catpawcontroller.png"/> <img src="https://styrofoampuppy.neocities.org/images/stamps/cottoncandyheart.gif"/> <img src="https://oddityz.neocities.org/stamps/pink/hellokitty.png"/> <img src="https://styrofoampuppy.neocities.org/images/stamps/pinkstars.png"/> <img src="https://missskunky-graphics.neocities.org/assets/graphics/stamps/misc/aesthetic44.png"/> <img src="https://yellow-horse.neocities.org/stamps/pokemon/sylveon4.gif"/> <img src="https://missskunky-graphics.neocities.org/assets/graphics/stamps/food/food-cinnamonrolls.png"/> <img src="https://missskunky-graphics.neocities.org/assets/graphics/stamps/food/food-cake.png"/> <img src="https://laboratory.neocities.org/stamps/pink/39.png"/> <img src="https://file.garden/Zj6PZ_oh-G9Y8C5c/Kazsgraphicsarchive/stamp%20collection%20%5E%5E/pink/c78ee5c6.png"/> <img src="https://file.garden/Zj6PZ_oh-G9Y8C5c/Kazsgraphicsarchive/stamp%20collection%20%5E%5E/pink/aesthetic_stamp_by_kawaiistamps_dbmat19-fullview.jpg"/> <img src="https://file.garden/Zj6PZ_oh-G9Y8C5c/Kazsgraphicsarchive/stamp%20collection%20%5E%5E/pink/da5rg6i-4f5889c7-396e-4946-9ad0-cd1237dcac25.png"/> <img src="https://file.garden/Zj6PZ_oh-G9Y8C5c/Kazsgraphicsarchive/stamp%20collection%20%5E%5E/pink/dc1ont1-876d216d-6457-432a-a0d0-a72488f38658.png"/>
+</p>
+
+<p align="center">
+<img src="https://wowzow.neocities.org/div/div11.png"/>
+</p>
+ 
   <p align="center">
   <img src="https://pixelsafari.neocities.org/dividers/bow/black.png" width="850"/>
   </p>
@@ -29,7 +41,7 @@ $`{\color{#ff00d4}\text{Friending/Mooting = 17-18+ age range'}}`$<br><br>
   $`{\color{#ff00d4}\text{LINKS}}`$
 </p>
 <br>
-
+<br>
 <p align="center">
 <img src="https://dividers.crd.co/assets/images/gallery02/31ee6ed2.gif?v=05d33f91" width="200"/>
 </p>
