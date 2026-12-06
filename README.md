@@ -22,8 +22,10 @@ $`{\color{#ff00d4}\text{Friending/Mooting = 17-18+ age range'}}`$<br><br>
   I usually animate and hope to create a neocities, but coding is so hard :'). I also go around signing Atabooks and trees!
  </p
   <p align="center">
-  <img src="https://pixelsafari.neocities.org/dividers/bow/black.png" width="850"></p>
-  </p><br><br>
+  <img src="https://pixelsafari.neocities.org/dividers/bow/black.png" width="850"/>
+  </p>
+  <br><br>
+  
 <p align="center">
 $`{\color{#f5bfeb}\text{About me! ⤵︎ '}}`$<br>
 https://pronouns.cc/@45intherooms
