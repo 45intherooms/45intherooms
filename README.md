@@ -18,6 +18,9 @@ $`{\color{#ff00d4}\text{Friending/Mooting = 17-18+ age range'}}`$<br><br>
  <p align="center">
   I'm not a roleplayer !
  </p>
+ <p align="center">
+  I usually animate and hope to create a neocities, but coding is so hard :').
+ </p>
 <p align="center">
 $`{\color{#f5bfeb}\text{About me! ⤵︎ '}}`$<br>
 https://pronouns.cc/@45intherooms
