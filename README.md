@@ -1,6 +1,5 @@
 <p align="center">
 <img src="https://dividers.crd.co/assets/images/gallery02/5ead3573.gif?v=05d33f91" width="820"> 
- <img src="https://pixelsafari.neocities.org/dividers/bow/black.png" width="890"> 
 <br><img src="https://poempuppy.neocities.org/resources/buttons/IMG_8431.GIF"> <img src="https://poempuppy.neocities.org/resources/buttons/tumblr_5170ee806fccf452f22e93f4d242eceb_c64d1c53_75.webp"><br>
  <img src="https://poempuppy.neocities.org/resources/stamps/0013.gif" width="97" height="54"><br>
  <img src="https://poempuppy.neocities.org/resources/pixels/swg08k.gif" width="100">
@@ -21,7 +20,10 @@ $`{\color{#ff00d4}\text{Friending/Mooting = 17-18+ age range'}}`$<br><br>
  </p>
  <p align="center">
   I usually animate and hope to create a neocities, but coding is so hard :'). I also go around signing Atabooks and trees!
- </p>
+ </p
+  <p align="center">
+  <img src="https://pixelsafari.neocities.org/dividers/bow/black.png" width="890"> 
+  </p><br><br>
 <p align="center">
 $`{\color{#f5bfeb}\text{About me! ⤵︎ '}}`$<br>
 https://pronouns.cc/@45intherooms
