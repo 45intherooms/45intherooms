@@ -19,7 +19,7 @@ $`{\color{#ff00d4}\text{Friending/Mooting = 17-18+ age range'}}`$<br><br>
   I'm not a roleplayer !
  </p>
  <p align="center">
-  I usually animate and hope to create a neocities, but coding is so hard :').
+  I usually animate and hope to create a neocities, but coding is so hard :'). I also go around signing Atabooks and trees!
  </p>
 <p align="center">
 $`{\color{#f5bfeb}\text{About me! ⤵︎ '}}`$<br>
