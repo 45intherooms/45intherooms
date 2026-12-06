@@ -6,10 +6,10 @@
 <br><br>
 
 <p align="center">
-<img src="https://i.postimg.cc/3JBB9t4H/black.gif"/> $`{\color{#f5bfeb}\text{Angel | Moe '}}`$ <img src="https://i.postimg.cc/3JBB9t4H/black.gif"/>
+ $`{\color{#f5bfeb}\text{Angel | Moe}}`$
 </center>
 <p align="center">
-<img src="https://poempuppy.neocities.org/resources/pixels/2yvms8.gif"/> $`{\color{#a17599}\text{ADULT USER  '}}`$ <img src="https://poempuppy.neocities.org/resources/pixels/2yvms8.gif"/>
+<img src="https://poempuppy.neocities.org/resources/pixels/2yvms8.gif"/> $`{\color{#a17599}\text{ADULT USER}}`$ <img src="https://poempuppy.neocities.org/resources/pixels/2yvms8.gif"/>
 </center>
  <p align="center">
 $`{\color{#ff00d4}\text{Friending/Mooting = 17-18+ age range'}}`$<br><br>
