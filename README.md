@@ -52,8 +52,14 @@ $`{\color{#f5bfeb}\text{About me! ⤵︎ '}}`$<br>
 https://pronouns.cc/@45intherooms
 </p>
 <p align="center">
+<img src="https://i.postimg.cc/y8rSXmBj/3.gif"/>
+</p>
+<p align="center">
  $`{\color{#f5bfeb}\text{My Atabook ⤵︎}}`$
  <br> https://45intherooms.atabook.org/<br>
+</p>
+<p align="center">
+<img src="https://i.postimg.cc/y8rSXmBj/3.gif"/>
 </p>
 <p align="center">
 $`{\color{#f5bfeb}\text{Color my tree ! ⤵︎}}`$<br>
@@ -61,13 +67,22 @@ https://colormytree.me/2026/01M93K1V5PBYWRB2DPGCWS106Z<br>or<br>
 https://decomytree.net/t/xtskygvd<br>
 ( Just in case if one doesn't work. You can also sign both or either one! )
 </p>
+<p align="center">
+<img src="https://i.postimg.cc/y8rSXmBj/3.gif"/>
+</p>
  <p align="center">
  $`{\color{#f5bfeb}\text{My Roblox Profile ( Friend me freely. I don't have chat! )}}`$<br>
  https://www.roblox.com/users/12095698468/profile
  </p>
  <p align="center">
+<img src="https://i.postimg.cc/y8rSXmBj/3.gif"/>
+</p>
+ <p align="center">
 $`{\color{#f5bfeb}\text{My Strawpage ! ⤵︎}}`$<br>
 https://dullpanda.straw.page
+</p>
+<p align="center">
+<img src="https://i.postimg.cc/y8rSXmBj/3.gif"/>
 </p>
  <p align="center">
  I ALWAYS sign back, whether it's Atabook or Coloring my tree!
