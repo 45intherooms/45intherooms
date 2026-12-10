@@ -22,7 +22,7 @@ $`{\color{#ff00d4}\text{Friending/Mooting = 17-18+ age range'}}`$<br><br>
   I usually animate and hope to create a neocities, but coding is so hard :'). I also go around signing Atabooks and trees! I also love to make friends! ^_^ /pos
  <br>
  P.S. I sometimes may accidentally press on wrong emotes (mostly hearts.. idk how to get rid of it), sorry!!
- </p>
+ </p><br>
 
 <p align="center">
 <img src="https://wowzow.neocities.org/div/div12.png"/> 
