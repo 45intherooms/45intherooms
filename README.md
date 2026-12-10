@@ -13,8 +13,8 @@
 </center>
  <p align="center">
 $`{\color{#ff00d4}\text{Friending/Mooting = 17-18+ age range'}}`$<br><br>
- $`{\color{#f5bfeb}\text{'}}`$   <br>
- </p>
+ $`{\color{#f5bfeb}\text{BMF/INT ENC!! ^_^}}`$   <br>
+ </p><br>
  <p align="center">
   I'm not a roleplayer !
  </p>
