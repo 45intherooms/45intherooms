@@ -67,7 +67,7 @@ https://pronouns.cc/@45intherooms
 </p>
 <p align="center">
 $`{\color{#f5bfeb}\text{Color my tree ! ⤵︎}}`$<br>
-https://colormytree.me/2026/01M93K1V5PBYWRB2DPGCWS106Z<br>or<br>
+https://colormytree.me/2026/01M93K1V5PBYWRB2DPGCWS106Z (Replying to Skittle's message, thank you so much and merry christmas!! X] )<br>or<br>
 https://decomytree.net/t/xtskygvd<br>
 ( Just in case if one doesn't work. You can also sign both or either one! )
 </p>
