@@ -26,7 +26,6 @@ I would also want to clarify, I'm not a roleplayer, nor want to be included. Jus
  <p align="center">
   I usually animate and hope to create a neocities, but coding is so hard :'). I also go around signing Atabooks and trees! I also love to make friends! ^_^ /pos
  <br>
- P.S. I sometimes may accidentally press on wrong emotes (mostly hearts.. idk how to get rid of it), sorry!!
  </p><br>
 
 <p align="center">
