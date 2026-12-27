@@ -18,7 +18,7 @@ $`{\color{#ff00d4}\text{Friending/Mooting = 17-18+ age range'}}`$<br><br>
 $`{\color{#f5bfeb}\text{BMF/INT ENC!!'}}`$<br>
  </p><br>
  <p align="center">
-I would also want to clarify, I'm not a roleplayer, nor want to be included. Just because I'm involved, or even near anyone who may be my sourcemate, doesn't mean I want to, or attempt to. I want to put this out in case, this has happened before. Thank you for understanding!
+I'm not a roleplayer :(, just to clarify.
  </p>
  <p align="center">
  Otherwise though, I'm alright with kin-twins and sourcemates!
