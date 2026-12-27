@@ -24,7 +24,7 @@ I'm not a roleplayer :(, just to clarify.
  Otherwise though, I'm alright with kin-twins and sourcemates!
  </p><br>
  <p align="center">
-  I usually animate and hope to create a neocities, but coding is so hard :'). I also go around signing Atabooks and trees! I also love to make friends! ^_^ /pos
+  I usually animate and hope to create a neocities, but coding is so hard :'). I also go around signing Atabooks and trees! I also love to make friends and drawing while on pony town! ^_^ /pos
  <br>
  </p><br>
 
