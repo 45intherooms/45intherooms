@@ -25,7 +25,10 @@ I'm not a roleplayer :(, just to clarify.
  </p><br>
  <p align="center">
   I usually animate and hope to create a neocities, but coding is so hard :'). I also go around signing Atabooks and trees! I also love to make friends and drawing while on pony town! ^_^ /pos
- <br>
+ <br><br>
+  <p align="center">
+   Special Thanks! 🩷 (Thank you so much!!):<br>
+   https://github.com/pt-everypony<br>
  </p><br>
 
 <p align="center">
