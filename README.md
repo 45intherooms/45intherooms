@@ -79,9 +79,7 @@ https://decomytree.net/t/xtskygvd<br>
 <p align="center">
 <img src="https://i.postimg.cc/y8rSXmBj/3.gif"/>
 </p>
- <p align="center">
- $`{\color{#f5bfeb}\text{My Roblox Profile ( Friend me freely. I don't have chat! )}}`$<br>
- https://www.roblox.com/users/12095698468/profile
+
  </p>
  <p align="center">
 <img src="https://i.postimg.cc/y8rSXmBj/3.gif"/>
